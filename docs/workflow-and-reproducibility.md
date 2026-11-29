@@ -1,7 +1,5 @@
 # Workflow and reproducibility
 
-<!-- Navigation header (not source content). Sections below originate from the README preserved at commit 7895f7e. -->
-
 ## Google Colab workflow
 
 This project was developed as a notebook-based Google Colab experiment rather than a standalone Python package. The notebooks are the primary implementation.

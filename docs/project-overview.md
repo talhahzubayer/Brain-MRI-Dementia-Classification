@@ -1,5 +1,3 @@
-<!-- Navigation header (not source content). Sections below originate from the README preserved at commit 7895f7e. -->
-
 # Brain MRI Classification for Dementia Severity
 
 An iterative deep learning study using custom convolutional neural networks (CNNs), ResNet50 and a Vision Transformer (ViT-B/16) to classify brain MRI images into three dementia-severity categories. The project was developed and executed as a Google Colab notebook workflow using PyTorch, with the final recorded experiments run on an NVIDIA L4 GPU.

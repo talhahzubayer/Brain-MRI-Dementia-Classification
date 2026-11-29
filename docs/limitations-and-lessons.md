@@ -1,7 +1,5 @@
 # Limitations and lessons
 
-<!-- Navigation header (not source content). Sections below originate from the README preserved at commit 7895f7e. -->
-
 ## Limitations
 
 - **Image-level rather than patient-level splitting.** Patient identifiers were not available. If multiple images originated from the same patient, patient information could potentially be represented across different splits.

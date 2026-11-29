@@ -1,7 +1,5 @@
 # Testing and evaluation
 
-<!-- Navigation header (not source content). Sections below originate from the README preserved at commit 7895f7e. -->
-
 ## Held-out testing strategy and why the filenames were changed
 
 The testing workflow was a deliberate part of the project design and was also the reason for the separate filename-preparation step.
@@ -60,7 +58,7 @@ These counts are recorded by the first experiment's loader output in every versi
 
 The held-out test population contains 269 `MildImpairment`, 109 `ModerateImpairment` and 384 `NoImpairment` images, preserving the overall class distribution.
 
-Every experiment calls the loader factory again, so `ImageFolder` is instantiated afresh and the split indices are regenerated deterministically in memory rather than read back from disk. The model comparisons therefore use the same image-level train, validation and test populations when the dataset ordering is unchanged. This follows from the deterministic design rather than from a file-by-file check: the split files from the original runs are not included in this repository, so cross-run identity cannot be verified against them.
+Every experiment calls the loader factory again, so `ImageFolder` is instantiated afresh and the split indices are regenerated deterministically in memory rather than read back from disk. The model comparisons therefore use the same image-level train, validation and test populations when the dataset ordering is unchanged. This follows from the deterministic design; the split files from the original runs are not included in this repository, so it cannot be confirmed file by file.
 
 ### Recording the split
 
